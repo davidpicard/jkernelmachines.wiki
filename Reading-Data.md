@@ -2,6 +2,8 @@ Although it is very easy to write your own data importer, JKernelMachines curren
 
 	public static List<TrainingSample<double[]>> importFromFile(String filename) throws IOException;
 
+The main limitation of this importer is that features have to be double vectors, hence the `List<TrainingSample<double[]>>` that is returned.
+
 The following simple example (available in fr.lip6.test.io.TestLibSVM) reads two libsvm data files. It then trains an SVM with Gaussian kernel on the first list and evaluate the error rate on the second list.
 
 		String trainfile = "train.txt"
