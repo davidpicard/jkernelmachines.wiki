@@ -1,5 +1,6 @@
-Although it is very easy to write your own data importer, JKernelMachines currently only supports libsvm data format natively. For this purpose, the class `LibSVMImporter` provides a method to read a libsvm data file and return the associated list of `TrainingSample`.
+Although it is very easy to write your own data importer, JKernelMachines currently only supports libsvm data format natively. For this purpose, the class `LibSVMImporter` provides a method to read a libsvm data file and return the associated list of `TrainingSample`:
 
+	public static List<TrainingSample<double[]>> importFromFile(String filename) throws IOException;
 
 The following simple example (available in fr.lip6.test.io.TestLibSVM) reads two libsvm data files. It then trains an SVM with Gaussian kernel on the first list and evaluate the error rate on the second list.
 
