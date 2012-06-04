@@ -1,17 +1,37 @@
-## Building JKernelMachines
+### Compiling JKernelMachines
+to compile the library, just use the default ant task. Type ant in a terminal:
 
-JKernelMachines is a simple stand alone java library. It is thus only composed of a single jar archive containing all the classes.
+$ ant
 
-JKernelMachines uses the Ant build system. Therefore, to produce the jkernelmachines.jar archive, just enter ant `ant` in a terminal in the root folder of the project:
+This should produce the jkernelmachines.jar archive.
 
-    $ ant
+### Documentation
+To compile documentation, use the doc task:
 
-A directory `build` should be created with all the `*.class` files in it, along with the jar archive.
+$ ant doc
 
-### Javadoc
+Documentation should be in the doc/ directory.
+You can generate a jar with documentation files with the docjar target:
 
-In order to build the javadoc associated with the project, use the `doc` task in `ant`:
+$ ant docjar
 
-    $ ant doc
+You can also generate a jar with source files using the sourcejar task:
 
-A directory `doc` should be created with the all the html files in it.
+$ ant sourcejar
+
+### Unit testing
+A very simple and naive unit testing procedure is available with the test target:
+
+$ ant test
+
+It should not output any warning. If it does and you didn't touch the code at all,
+please report it. It is currently very rough and should only be considered as a 
+level 0 sanity check for your modifications to the code.
+
+To generate all jars and testing, the full task is available:
+
+### Complete build
+$ ant full
+
+It should issue all previous tasks.
+
