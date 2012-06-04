@@ -28,9 +28,9 @@ It should not output any warning. If it does and you didn't touch the code at al
 please report it. It is currently very rough and should only be considered as a 
 level 0 sanity check for your modifications to the code.
 
+### Complete build
 To generate all jars and testing, the full task is available:
 
-### Complete build
 $ ant full
 
 It should issue all previous tasks.
