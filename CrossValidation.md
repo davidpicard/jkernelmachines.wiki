@@ -32,8 +32,7 @@ Currently, 2 crossvalidation techniques are available, namely `RandomSplitCrossV
 Suppose you have a `Classifier<double[]> c` and a `List<TrainingSample<double[]>> l`, you can initialize a CrossValidation as follows:
 
 	Evaluator<double[]> eval = new AccuracyEvaluator<double[]>();
-	RandomSplitCrossValidation<double[]> cv = new RandomSplitCrossValidation<double[]>(
-			c, l, eval);
+	RandomSplitCrossValidation<double[]> cv = new RandomSplitCrossValidation<double[]>(c, l, eval);
 	cv.setTrainPercent(0.80);
 	cv.setNbTest(10);
 
