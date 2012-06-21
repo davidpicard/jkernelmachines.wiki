@@ -10,7 +10,7 @@ You provide the kernel, with care for the learning, handling data, cross-validat
 
 ### Why should I use it?
 
-It's free (as in free beer), very easy to use, reasonably fast, with a lot of features.
+It's free (as in free speech), very easy to use, reasonably fast, with a lot of features.
 
 ### What do I need in order to use JKernelMachines?
 
