@@ -6,7 +6,7 @@ JKernelMachines is a java library for learning with kernels. It is primary desig
 
 ## Features
 
-* Several learning algorithms (LaSVM, SMO, SimpleMKL, GradMKL, QNPKL, SGDQN, Pegasos, ...)
+* Several learning algorithms (LaSVM, LaSVM-I, SMO, SimpleMKL, GradMKL, QNPKL, SGDQN, Pegasos, ...)
 * Datatype agnosticism through Java Generics
 * Easy coding of new kernels
 * Several standard and exotic kernels (kernel on bags, combination kernels, ...)
