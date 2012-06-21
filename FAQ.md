@@ -1,6 +1,7 @@
 ### What is JKernelMachines?
 
-JKernelMachines is a java library for learning with kernels. It is primary designed to deal with custom kernels that are not easily found in standard libraries, such as kernels on structured data. 
+JKernelMachines is a java library for learning with kernels. It is primary designed to deal with custom kernels that are not easily found in standard libraries, such as kernels on structured data.
+Check the [wiki](https://github.com/davidpicard/jkernelmachines/wiki) for more information.
 
 ### What is the targeted audience?
 
