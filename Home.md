@@ -24,3 +24,6 @@ JKernelMachines is a java library for learning with kernels. It is primary desig
 * [Evaluation](https://github.com/davidpicard/jkernelmachines/wiki/Evaluation)
 * [CrossValidation](https://github.com/davidpicard/jkernelmachines/wiki/CrossValidation)
 * [Standalone programs](https://github.com/davidpicard/jkernelmachines/wiki/Standalone-programs)
+
+
+## [FAQ](https://github.com/davidpicard/jkernelmachines/wiki/FAQ)
