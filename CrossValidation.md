@@ -27,7 +27,7 @@ There is a common `CrossValidation` interface for all implemented methods. This 
 	
 	}
 
-Currently, 2 crossvalidation techniques are available, namely `RandomSplitCrossValidation` and `LeaveOneOutCrossValidation`. `RandomSplitCrossValidation` performs several evaluation of the classifier using a random split of the provided sample set. `LeaveOneOutCrossValidation` is the implementation of the well known leave one out protocole. `CrossValidation` is agnostic regarding data type (as is the whole library) but also regarding the metric used (please refer to the `Evaluator` classes for this point).
+Currently, 3 crossvalidation techniques are available, namely `RandomSplitCrossValidation`, `LeaveOneOutCrossValidation` and `NFoldCrossValidation`. `RandomSplitCrossValidation` performs several evaluation of the classifier using a random split of the provided sample set. `LeaveOneOutCrossValidation` is the implementation of the well known leave one out protocole. `NFoldCrossValidation` splits the data in n subset, using (n-1) for training and the last one for testing. `CrossValidation` is agnostic regarding data type (as is the whole library) but also regarding the metric used (please refer to the `Evaluator` classes for this point).
 
 Suppose you have a `Classifier<double[]> c` and a `List<TrainingSample<double[]>> l`, you can initialize a CrossValidation as follows:
 
