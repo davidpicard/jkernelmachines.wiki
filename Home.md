@@ -7,10 +7,12 @@ JKernelMachines is a java library for learning with kernels. It is primary desig
 ## Features
 
 * Several learning algorithms (LaSVM, LaSVM-I, SMO, SimpleMKL, GradMKL, QNPKL, SGDQN, Pegasos, ...)
+* Multiclass classification through generic classifiers.
 * Datatype agnosticism through Java Generics
 * Easy coding of new kernels
 * Several standard and exotic kernels (kernel on bags, combination kernels, ...)
 * Input system (can read libsvm and csv files)
+* Toys generator for artificial data
 * Evaluation and Cross Validation packages
 * Stand alone (requires only a working jdk and ant for easy compiling)
 
@@ -20,7 +22,9 @@ JKernelMachines is a java library for learning with kernels. It is primary desig
 * [Basic Example](https://github.com/davidpicard/jkernelmachines/wiki/Basic-Example)
 * [Kernels](https://github.com/davidpicard/jkernelmachines/wiki/Kernel-HowTo)
 * [Classifier Training](https://github.com/davidpicard/jkernelmachines/wiki/Classifier-Training)
+* [Multiclass Training](https://github.com/davidpicard/jkernelmachines/wiki/Multiclass)
 * [Reading data](https://github.com/davidpicard/jkernelmachines/wiki/Reading-Data)
+* [Data generators](https://github.com/davidpicard/jkernelmachines/wiki/Data-Generators)
 * [Evaluation](https://github.com/davidpicard/jkernelmachines/wiki/Evaluation)
 * [CrossValidation](https://github.com/davidpicard/jkernelmachines/wiki/CrossValidation)
 * [Standalone programs](https://github.com/davidpicard/jkernelmachines/wiki/Standalone-programs)
