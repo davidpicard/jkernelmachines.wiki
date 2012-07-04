@@ -18,3 +18,4 @@ The value returned by the multiclass classifier is the integer corresponding to 
 		}
 
 To evaluate the multiclass accuracy, the `MulticlassAccuracyEvaluator` class is your friend.
+A useful example of multiclass training and evaluation is provided in `fr.lip6.example.MulticlassExample`.
