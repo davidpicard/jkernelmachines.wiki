@@ -19,14 +19,13 @@ You can also generate a jar with source files using the sourcejar task:
 
 $ ant sourcejar
 
-### Unit testing
-A very simple and naive unit testing procedure is available with the test target:
+### JUnit testing
+Junit testing procedure is available with the junit target:
 
-$ ant test
+$ ant junit
 
 It should not output any warning. If it does and you didn't touch the code at all,
-please report it. It is currently very rough and should only be considered as a 
-level 0 sanity check for your modifications to the code.
+please report it. You need to specify the location of your junit libraries in the configuration file.
 
 ### Complete build
 To generate all jars and testing, the full task is available:
