@@ -20,9 +20,3 @@ A working jdk, and that's all! JKernelMachines is a completely standalone Java l
 ### Can I contribute?
 
 Of course! Contributions are encouraged. If you feel a fundamental kernel is missing, you can reach the author (picard -at- ensea -dot- fr) for inclusion in future releases.
-
-### Why don't you use JUnit for unit testing?
-
-Clearly, unit testing is very very rough at the time. The JUnit option was discarded because it would have add a dependency to the library which is completely not the philosophy of JKernelMachines. JKernelMachines is meant to be dead simple. You download the jar, you write you small code using the tutorials, and that's all.
-
-Probably, future versions will include a full unit testing procedure as another project. JUnit will then be surely used to do things well. But until this parallel project sees the light, unit testing in the core library will stay very rough.
