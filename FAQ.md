@@ -5,7 +5,7 @@ Check the [wiki](https://github.com/davidpicard/jkernelmachines/wiki) for more i
 
 ### What is the targeted audience?
 
-It is primarily designed for researchers looking for Kernel Machines with exotic kernels. If you are looking for an ultra-fast classifier to put into production, you would better look at other popular software. JKernelMachines is meant as a library providing learning algorithms compatible with any kernels, which means you with have to code your final program.
+It is primarily designed for researchers looking for Kernel Machines with exotic kernels. If you are looking for an ultra-fast classifier to put into production, you would better look at other popular software. JKernelMachines is meant as a library providing learning algorithms compatible with any kernels, which means you will have to code your final program.
 
 You provide the kernel, with care for the learning, handling data, cross-validation, etc.
 
