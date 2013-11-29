@@ -11,8 +11,9 @@ JKernelMachines is a java library for learning with kernels. It is primary desig
 * Datatype agnosticism through Java Generics
 * Easy coding of new kernels
 * Several standard and exotic kernels (kernel on bags, combination kernels, ...)
-* Input system (can read libsvm and csv files)
+* Input system (can read libsvm, csv and fvec files)
 * Toys generator for artificial data
+* Basic linear algebra package (optionally based on [EJML](http://code.google.com/p/efficient-java-matrix-library/)
 * Evaluation and Cross Validation packages
 * Stand alone (requires only a working jdk and ant for easy compiling)
 
