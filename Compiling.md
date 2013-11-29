@@ -34,3 +34,7 @@ $ ant full
 
 It should issue all previous tasks.
 
+### EJML (optional)
+[EJML](http://code.google.com/p/efficient-java-matrix-library/) can be used a the BLAS engine for some matrix operations. This feature is totally optional and invisible to the user.
+
+To enable EJML at compile time, just copy the 'ejml.jar' file to the JKernelMachines folder before calling ant. The script checks for the availability of the library and compile the wrapper classes.
