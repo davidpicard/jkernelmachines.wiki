@@ -27,3 +27,8 @@ A eigen decomposition can be performed like this
     // from the eignvectors ei[0] and the eigenvalues ei[1]
     double[][] Xrec = MatrixOperations.mul(ei[0], MatrixOperations.mul(ei[1], MatrixOperations.trans(ei[0])));
 
+While all operations provided by the package are available thanks to internal routines, they can be replace by the more efficient routines of [EJML](http://code.google.com/p/efficient-java-matrix-library/) at no cost. In fact, all you have to do is to ensure 'ejml.jar' is in the JkernelMachines folder before compiling, and then in the classpath of your application. That is, you must launch the application using
+
+    java -cp jkernelmachines.jar:ejml.jar
+
+JKernelMachines automatically checks for the availability of EJML, and uses its routines for the eig decomposition.
