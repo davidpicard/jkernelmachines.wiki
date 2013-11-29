@@ -16,6 +16,7 @@ It's free (as in free speech), very easy to use, reasonably fast, with a lot of 
 ### What do I need in order to use JKernelMachines?
 
 A working jdk, and that's all! JKernelMachines is a completely standalone Java library, meaning that no additional jar files are needed.
+However, most algebra computation can be accelerated using the [EJML](http://code.google.com/p/efficient-java-matrix-library/) library. To use it, just copy the EJML jar file in JKernelMachines folder before launching ant, and the script will automatically detect it and compile some wrappers. At run time, if the EJML jar is in the classpath, the wrappers are used for matrix operations.
 
 ### Can I contribute?
 
